@@ -18,6 +18,7 @@
 #include "solo3v3.h"
 #include "ArenaTeam.h"
 #include "ObjectGuid.h"
+#include "WorldConfig.h"
 #include "WorldMock.h"
 #include "gtest/gtest.h"
 
